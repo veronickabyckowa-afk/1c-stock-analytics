@@ -1,0 +1,101 @@
+{
+  "batch_id": "demo-stock-001",
+  "items": [
+    {
+      "sku": "A-100",
+      "name": "Терминал сбора данных",
+      "warehouse": "Основной",
+      "quantity": 18,
+      "minimum": 10,
+      "unit_cost": 28500
+    },
+    {
+      "sku": "A-101",
+      "name": "Сканер штрихкодов",
+      "warehouse": "Основной",
+      "quantity": 4,
+      "minimum": 12,
+      "unit_cost": 7400
+    },
+    {
+      "sku": "A-102",
+      "name": "Принтер этикеток",
+      "warehouse": "Основной",
+      "quantity": 7,
+      "minimum": 5,
+      "unit_cost": 14900
+    },
+    {
+      "sku": "A-103",
+      "name": "Термолента 57 мм",
+      "warehouse": "Основной",
+      "quantity": 340,
+      "minimum": 100,
+      "unit_cost": 65
+    },
+    {
+      "sku": "A-104",
+      "name": "Этикетки 58×40",
+      "warehouse": "Основной",
+      "quantity": 25,
+      "minimum": 70,
+      "unit_cost": 210
+    },
+    {
+      "sku": "A-105",
+      "name": "Кабель USB-C",
+      "warehouse": "Основной",
+      "quantity": 60,
+      "minimum": 25,
+      "unit_cost": 390
+    },
+    {
+      "sku": "A-100",
+      "name": "Терминал сбора данных",
+      "warehouse": "Резервный",
+      "quantity": 2,
+      "minimum": 4,
+      "unit_cost": 28500
+    },
+    {
+      "sku": "A-101",
+      "name": "Сканер штрихкодов",
+      "warehouse": "Резервный",
+      "quantity": 16,
+      "minimum": 8,
+      "unit_cost": 7400
+    },
+    {
+      "sku": "A-106",
+      "name": "Весы торговые",
+      "warehouse": "Резервный",
+      "quantity": 0,
+      "minimum": 6,
+      "unit_cost": 9200
+    },
+    {
+      "sku": "A-107",
+      "name": "Денежный ящик",
+      "warehouse": "Резервный",
+      "quantity": 11,
+      "minimum": 5,
+      "unit_cost": 3800
+    },
+    {
+      "sku": "A-108",
+      "name": "Кассовая лента",
+      "warehouse": "Резервный",
+      "quantity": 80,
+      "minimum": 120,
+      "unit_cost": 90
+    },
+    {
+      "sku": "A-109",
+      "name": "Роутер",
+      "warehouse": "Резервный",
+      "quantity": 8,
+      "minimum": 6,
+      "unit_cost": 5300
+    }
+  ]
+}
